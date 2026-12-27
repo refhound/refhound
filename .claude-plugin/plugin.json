@@ -9,6 +9,7 @@
   "license": "MIT",
   "homepage": "https://github.com/refhound/refhound",
   "repository": "https://github.com/refhound/refhound",
+  "privacyPolicyUrl": "https://github.com/refhound/refhound/blob/main/PRIVACY.md",
   "keywords": [
     "design",
     "references",
