@@ -1,0 +1,21 @@
+{
+  "name": "refhound",
+  "displayName": "Refhound",
+  "version": "1.0.0",
+  "description": "Finds real references in 8 design galleries before you build a website, landing page or section, and turns them into one clear design direction.",
+  "author": {
+    "name": "Refhound"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/refhound/refhound",
+  "repository": "https://github.com/refhound/refhound",
+  "keywords": [
+    "design",
+    "references",
+    "inspiration",
+    "landing-page",
+    "website",
+    "frontend",
+    "ui"
+  ]
+}
